@@ -1,0 +1,6 @@
+{
+  "name": "HNM Public School Management",
+  "description": "Private browser-based School Management System for Hafiz Nazairul Islam Memorial Public School (HNM Public School), Sambhal — admissions, document locker, fees, payroll, exams, report cards, Document Studio, WhatsApp share desk, and encrypted backup vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
